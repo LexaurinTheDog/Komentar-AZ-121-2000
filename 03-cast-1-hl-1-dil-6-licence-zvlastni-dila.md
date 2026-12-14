@@ -1204,10 +1204,6 @@ Naopak **nepřevzaty** jsou ustanovení o zápisu mediátora, o úplatnosti medi
 
 **Klíčový test "v rámci pracovních povinností":** Nestačí, že dílo vzniklo v pracovní době nebo s použitím prostředků zaměstnavatele — rozhodující je, zda **úkolem zaměstnance bylo dílo vytvořit**. Programátor zaměstnaný k vývoji ERP systému vytvořil v noci doma soukromou hru — to **není zaměstnanecké dílo**, byť práva k němu mohou zaměstnavateli příslušet z jiných důvodů (např. konkurenční doložka).
 
-**Stěžejní judikatura:**
-- **NS sp. zn. 30 Cdo 2092/2013** — pro kvalifikaci jako zaměstnanecké dílo je rozhodující funkční vazba tvorby na pracovní povinnosti, nikoliv pouhá časová či lokální koincidence.
-- **NS sp. zn. 30 Cdo 717/2007** — pracovní smlouva nemusí konkrétní dílo přímo specifikovat; postačí obecná povinnost vytvářet díla daného typu.
-
 **DPP/DPČ jako pracovněprávní vztah:** Zákon hovoří o „pracovněprávním vztahu", což zahrnuje i dohody konané mimo pracovní poměr (DPP, DPČ). Praxe je obezřetná — pro DPP bez popisu pracovních úkolů (typicky jednorázová příležitostná činnost) je vhodnější uzavřít **vedlejší licenční smlouvu**, aby nedošlo k pochybnostem.
 
 #### Rozsah cessio legis — co přechází a co nikoliv
@@ -1330,7 +1326,6 @@ Pravidlo je dispozitivní — agentura a uživatel se mohou dohodnout jinak (typ
 - *Komentované ustanovení:* § 58 odst. 1 (cessio legis výkonu majetkových práv), odst. 4 (osobnostní práva, konkludentní souhlasy), odst. 6 (přiměřená dodatečná odměna), odst. 7 (fikce u SW/DB/kartografie), odst. 8 (trvání po skončení PP).
 - *Související ustanovení téhož zákona:* § 11 (osobnostní práva), § 61 (dílo na objednávku — vyloučeno u SW dle odst. 7); § 60 (školní dílo — kontrast).
 - *Související předpisy:* § 2374 OZ (obecná bestseller doložka); § 310 zákoníku práce (konkurenční doložka); § 2175 OZ (převod závodu).
-- *Judikatura:* NS sp. zn. 30 Cdo 2092/2013 (funkční vazba na pracovní povinnosti) a NS sp. zn. 30 Cdo 717/2007 (postačí obecná povinnost tvořit díla daného typu).
 
 **4. Subsumpce.** ERP modul: vznikl ke splnění pracovních povinností → zaměstnanecké dílo; výkon majetkových práv má ex lege zaměstnavatel. Hra: vytvořena mimo pracovní povinnosti (noc, doma, jiný předmět) → není zaměstnanecké dílo. U odměny dle odst. 6: jde o software, na nějž se podle odst. 6 ve spojení s odst. 7 nárok na dodatečnou odměnu nepoužije, ledaže je sjednáno jinak — bez ujednání nárok nevzniká.
 
@@ -1340,7 +1335,7 @@ Pravidlo je dispozitivní — agentura a uživatel se mohou dohodnout jinak (typ
 
 #### G. Protiargumenty a rizika
 
-- *„Vzniklo v pracovní době, tedy zaměstnanecké".* Neutralizace: rozhoduje funkční vazba na pracovní povinnosti, ne časová/lokální koincidence (NS 30 Cdo 2092/2013).
+- *„Vzniklo v pracovní době, tedy zaměstnanecké".* Neutralizace: rozhoduje funkční vazba na pracovní povinnosti, ne časová/lokální koincidence.
 - *„Software = nárok na bestseller odměnu".* Neutralizace: odst. 6 se na SW/DB/kartografii nepoužije, ledaže sjednáno jinak (odst. 7).
 - Slabé místo: u DPP/DPČ bez popisu úkolů je kvalifikace zaměstnaneckého díla sporná — vhodná je vedlejší licenční smlouva.
 
